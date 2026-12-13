@@ -1,0 +1,1400 @@
+{
+  "book": "book1.pdf",
+  "hotspots": [
+    {
+      "page": 10,
+      "x": 0.1302,
+      "y": 0.6366,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 6 – Pair off with a student and discuss if your partne",
+      "file": "audio/Unit 1/Lesson 1/U1 l1 ex 6 pg 10.mp3"
+    },
+    {
+      "page": 11,
+      "x": 0.0836,
+      "y": 0.7658,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Learn the words with their definitions.",
+      "file": "audio/Unit 1/Lesson 2/U1 L2 ex 2 pg 11.mp3"
+    },
+    {
+      "page": 13,
+      "x": 0.0836,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the text and be ready to answer the",
+      "file": "audio/Unit 1/Lesson 2/U1 L2 EX4 PG13.mp3"
+    },
+    {
+      "page": 14,
+      "x": 0.1302,
+      "y": 0.2086,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 7 – Answer the questions.",
+      "file": "audio/Unit 1/Lesson 2/U1 L2 EX7 PG 14.mp3"
+    },
+    {
+      "page": 15,
+      "x": 0.0836,
+      "y": 0.5674,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Listen, transcribe and say.",
+      "file": "audio/Unit 1/Lesson 3/U1 L3 EX 1 PG 15.mp3"
+    },
+    {
+      "page": 15,
+      "x": 0.0836,
+      "y": 0.6573,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Learn the words with their definitions",
+      "file": "audio/Unit 1/Lesson 3/U1 L3 EX 2 PG 15.mp3"
+    },
+    {
+      "page": 16,
+      "x": 0.1302,
+      "y": 0.7056,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the text.",
+      "file": "audio/Unit 1/Lesson 3/U1 L3 ex 4 pg 16.mp3"
+    },
+    {
+      "page": 18,
+      "x": 0.1302,
+      "y": 0.3985,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 7 – Answer the questions on the text.",
+      "file": "audio/Unit 1/Lesson 3/U1 L3 EX 7 PG18.mp3"
+    },
+    {
+      "page": 18,
+      "x": 0.1302,
+      "y": 0.5562,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 8 – Do you agree or disagree?",
+      "file": "audio/Unit 1/Lesson 3/U1 L3 EX8 PG 18.mp3"
+    },
+    {
+      "page": 19,
+      "x": 0.0836,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Listen and say.",
+      "file": "audio/Unit 1/Lesson 4/U1 L4 EX2 PG 19.mp3"
+    },
+    {
+      "page": 19,
+      "x": 0.0836,
+      "y": 0.2578,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Learn the new words.",
+      "file": "audio/Unit 1/Lesson 4/U1 L4 EX 4 PG 19.mp3"
+    },
+    {
+      "page": 20,
+      "x": 0.1302,
+      "y": 0.2763,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 6 – Read the text.",
+      "file": "audio/Unit 1/Lesson 4/U1 L4 EX 6 PG 20.mp3"
+    },
+    {
+      "page": 20,
+      "x": 0.1302,
+      "y": 0.8174,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 7 – Read the text again and say true or false.",
+      "file": "audio/Unit 1/Lesson 4/U1 L4 EX 7 PG 20.mp3"
+    },
+    {
+      "page": 21,
+      "x": 0.0836,
+      "y": 0.7244,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 9 – Listen and read the poem.",
+      "file": "audio/Unit 1/Lesson 4/U1 L4 EX 9 PG 21.mp3"
+    },
+    {
+      "page": 22,
+      "x": 0.1302,
+      "y": 0.4572,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Learn the words that go with happy – happiness.",
+      "file": "audio/Unit 1/Lesson 5/U1 L5 EX1 PG22.mp3"
+    },
+    {
+      "page": 22,
+      "x": 0.1302,
+      "y": 0.5881,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Listen, transcribe and read aloud.",
+      "file": "audio/Unit 1/Lesson 5/U1 L5 EX 2 PG22.mp3"
+    },
+    {
+      "page": 22,
+      "x": 0.1302,
+      "y": 0.6781,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Learn the words with their definitions.",
+      "file": "audio/Unit 1/Lesson 5/U1 L5 EX 3 PG 22.mp3"
+    },
+    {
+      "page": 23,
+      "x": 0.0836,
+      "y": 0.6967,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Read the text and be ready to answer comprehension",
+      "file": "audio/Unit 1/Lesson 5/U1 L5 EX5 PG 23.mp3"
+    },
+    {
+      "page": 25,
+      "x": 0.0836,
+      "y": 0.8013,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 8 – Answer the questions on the text.",
+      "file": "audio/Unit 1/Lesson 5/U1 L5 EX8 PG 25.mp3"
+    },
+    {
+      "page": 26,
+      "x": 0.1302,
+      "y": 0.7181,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Learn the words related to friendship",
+      "file": "audio/Unit 1/Lesson 6/U1 L6 EX 1 PG 26.mp3"
+    },
+    {
+      "page": 26,
+      "x": 0.1302,
+      "y": 0.5198,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 11 – Comment on the following.",
+      "file": "audio/Unit 1/Lesson 5/U1 L5 EX 11 PG26.mp3"
+    },
+    {
+      "page": 27,
+      "x": 0.0836,
+      "y": 0.2014,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Listen, transcribe and read aloud.",
+      "file": "audio/Unit 1/Lesson 6/U1 L6 EX2 PG 27.mp3"
+    },
+    {
+      "page": 28,
+      "x": 0.1302,
+      "y": 0.2763,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Read the text.",
+      "file": "audio/Unit 1/Lesson 6/U1 L6 EX 5 PG28.mp3"
+    },
+    {
+      "page": 28,
+      "x": 0.1302,
+      "y": 0.7634,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 6 – Read the text again and say true or false.",
+      "file": "audio/Unit 1/Lesson 6/U1 L6 EX6 PG 28.mp3"
+    },
+    {
+      "page": 29,
+      "x": 0.0836,
+      "y": 0.7915,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 10 – Sing along.",
+      "file": "audio/Unit 1/Lesson 6/U1 L6 EX 10 PG 29.mp3"
+    },
+    {
+      "page": 31,
+      "x": 0.0836,
+      "y": 0.1665,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Change the direct speech into the reported speech",
+      "file": "audio/Unit 2/Lesson 1/U2 L1 EX 1 PG 31.mp3"
+    },
+    {
+      "page": 31,
+      "x": 0.0836,
+      "y": 0.5724,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Rewrite the sentences according to the pattern.",
+      "file": "audio/Unit 2/Lesson 1/U2 L1 EX 2 PG 31.mp3"
+    },
+    {
+      "page": 32,
+      "x": 0.1302,
+      "y": 0.1408,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Read the sentences with Complex object and write",
+      "file": "audio/Unit 2/Lesson 1/U2 L1 EX 3 PG 32.mp3"
+    },
+    {
+      "page": 33,
+      "x": 0.0836,
+      "y": 0.1493,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – There is a ........... under the ...........",
+      "file": "audio/Unit 2/Lesson 2/U2 L2 EX 1 PG33.mp3"
+    },
+    {
+      "page": 34,
+      "x": 0.1302,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Read the text.",
+      "file": "audio/Unit 2/Lesson 2/U2 L2 EX 3 PG34.mp3"
+    },
+    {
+      "page": 34,
+      "x": 0.1302,
+      "y": 0.7062,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Concentrate on what you are listening to.",
+      "file": "audio/Unit 2/Lesson 2/U2 L2 EX4 PG 34.mp3"
+    },
+    {
+      "page": 35,
+      "x": 0.0302,
+      "y": 0.1277,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Smile and say “Hello” when you meet someone new. S",
+      "file": "audio/Unit 2/Lesson 3/U2 L3 EX1 PG 35.mp3"
+    },
+    {
+      "page": 35,
+      "x": 0.0302,
+      "y": 0.3628,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Don’t be boring. Don’t just say “yes” or “No” when",
+      "file": "audio/Unit 2/Lesson 2/U2 L2 EX 5 PG35.mp3"
+    },
+    {
+      "page": 36,
+      "x": 0.1302,
+      "y": 0.2292,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – People sometimes do shopping taking with themselve",
+      "file": "audio/Unit 2/Lesson 3/U2 L3 EX3 PG 36.mp3"
+    },
+    {
+      "page": 37,
+      "x": 0.0836,
+      "y": 0.1041,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – What language skills do you know?",
+      "file": "audio/Unit 2/Lesson 4/U2 L4 EX 1 PG37.mp3"
+    },
+    {
+      "page": 37,
+      "x": 0.0836,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Take turns answering the questions on the text.",
+      "file": "audio/Unit 2/Lesson 3/U2 L3 EX4 PG 37.mp3"
+    },
+    {
+      "page": 38,
+      "x": 0.1302,
+      "y": 0.5333,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Read and try to use the phrases in italics talking",
+      "file": "audio/Unit 2/Lesson 4/U2 L4 EX 2 PG 38.mp3"
+    },
+    {
+      "page": 40,
+      "x": 0.1302,
+      "y": 0.399,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the telephone conversation and try to remembe",
+      "file": "audio/Unit 2/Lesson 4/U2 L4 EX4 PG 40.mp3"
+    },
+    {
+      "page": 41,
+      "x": 0.0836,
+      "y": 0.4983,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Vocabulary development.",
+      "file": "audio/Unit 2/Lesson 5/U2 L5 EX 1 PG 41.mp3"
+    },
+    {
+      "page": 42,
+      "x": 0.1302,
+      "y": 0.1493,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – The teacher gave us the … instruction of how to wr",
+      "file": "audio/Unit 2/Lesson 5/U2 L5 EX 3 PG 42.mp3"
+    },
+    {
+      "page": 43,
+      "x": 0.0836,
+      "y": 0.1094,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read a sample paragraph on the topic “My first",
+      "file": "audio/Unit 2/Lesson 5/U2 L5 EX 4 PG 43.mp3"
+    },
+    {
+      "page": 44,
+      "x": 0.1302,
+      "y": 0.4381,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 10 – Let’s play. The game is called “A funny paragraph”",
+      "file": "audio/Unit 2/Lesson 5/U2 L5 EX10 PG 44.mp3"
+    },
+    {
+      "page": 45,
+      "x": 0.0836,
+      "y": 0.2845,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Group the adjectives below into the ones indicatin",
+      "file": "audio/Unit 2/Lesson 6/U2 L6 EX 2 PG45.mp3"
+    },
+    {
+      "page": 45,
+      "x": 0.0836,
+      "y": 0.5828,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Learn more compound adjectives to express people’s",
+      "file": "audio/Unit 2/Lesson 6/U2 L6 EX3 PG 45.mp3"
+    },
+    {
+      "page": 46,
+      "x": 0.1302,
+      "y": 0.3799,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 7 – Reporting the requests.",
+      "file": "audio/Unit 2/Lesson 6/U2 L6 EX 7 PG 46.mp3"
+    },
+    {
+      "page": 46,
+      "x": 0.1302,
+      "y": 0.6001,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 8 – Could you help me with my case?",
+      "file": "audio/Unit 2/Lesson 6/U2 L6 EX8 PG 46.mp3"
+    },
+    {
+      "page": 47,
+      "x": 0.0836,
+      "y": 0.5531,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 10 – Change these sentences into complex sentences",
+      "file": "audio/Unit 2/Lesson 6/U2 L6 EX10 PG 47.mp3"
+    },
+    {
+      "page": 48,
+      "x": 0.1302,
+      "y": 0.2121,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Transcribe and read the following words.",
+      "file": "audio/Unit 3/Lesson 1/U3 L1 EX 1 PG 48.mp3"
+    },
+    {
+      "page": 48,
+      "x": 0.1302,
+      "y": 0.3109,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Learn the new words and their meanings.",
+      "file": "audio/Unit 3/Lesson 1/U3 L1 EX 2 PG 48.mp3"
+    },
+    {
+      "page": 48,
+      "x": 0.1302,
+      "y": 0.7565,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the text and be ready to answer the",
+      "file": "audio/Unit 3/Lesson 1/U3 L1 EX 4 PG 48.mp3"
+    },
+    {
+      "page": 49,
+      "x": 0.0836,
+      "y": 0.7405,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 7 – Read and discuss with a partner the passage on",
+      "file": "audio/Unit 3/Lesson 1/U3 L1 EX 7 PG 49.mp3"
+    },
+    {
+      "page": 50,
+      "x": 0.1302,
+      "y": 0.5786,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Transcribe and say the following.",
+      "file": "audio/Unit 3/Lesson 2/U3 L2 EX 1 PG 50.mp3"
+    },
+    {
+      "page": 50,
+      "x": 0.1302,
+      "y": 0.6686,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Vocabulary development.",
+      "file": "audio/Unit 3/Lesson 2/U3 L2 EX2 PG 50.mp3"
+    },
+    {
+      "page": 50,
+      "x": 0.1302,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 8 – In groups discuss advantages and disadvantages",
+      "file": "audio/Unit 3/Lesson 1/U3 L1 EX8 PG 50.mp3"
+    },
+    {
+      "page": 51,
+      "x": 0.0836,
+      "y": 0.5225,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the text and be ready to answer the",
+      "file": "audio/Unit 3/Lesson 2/U3 L2 EX 4 PG51.mp3"
+    },
+    {
+      "page": 52,
+      "x": 0.1302,
+      "y": 0.2663,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Mesopotamia and ancient Greek could be the “cradle",
+      "file": "audio/Unit 3/Lesson 3/U3 L3 EX 1 PG 52.mp3"
+    },
+    {
+      "page": 52,
+      "x": 0.1302,
+      "y": 0.24,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Say true or false.",
+      "file": "audio/Unit 3/Lesson 2/U3 L2 EX 5 PGB52.mp3"
+    },
+    {
+      "page": 53,
+      "x": 0.0836,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Discuss the following. You can be a hero.",
+      "file": "audio/Unit 3/Lesson 3/U3 L3 EX2 PG53.mp3"
+    },
+    {
+      "page": 53,
+      "x": 0.0836,
+      "y": 0.3033,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Pair work. Discuss these questions. Then read the",
+      "file": "audio/Unit 3/Lesson 3/U3 L3 EX 3 PG 53.mp3"
+    },
+    {
+      "page": 53,
+      "x": 0.0836,
+      "y": 0.1719,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Have you ever heard of someone who saved a person ",
+      "file": "audio/Unit 3/Lesson 3/U3 L3 EX 4 PG53.mp3"
+    },
+    {
+      "page": 56,
+      "x": 0.1302,
+      "y": 0.615,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 7 – Divide into groups and discuss these questions. Th",
+      "file": "audio/Unit 3/Lesson 3/U3 L3 EX 7 PG 56.mp3"
+    },
+    {
+      "page": 58,
+      "x": 0.1302,
+      "y": 0.1868,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Discuss with a classmate:",
+      "file": "audio/Unit 4/Lesson 1/U4 L1 EX 1 PG 58.mp3"
+    },
+    {
+      "page": 58,
+      "x": 0.1236,
+      "y": 0.2582,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Can you think of any ancient sights in Dashoguz we",
+      "file": "audio/Unit 4/Lesson 1/U4 L1 EX 2 PG58.mp3"
+    },
+    {
+      "page": 59,
+      "x": 0.0836,
+      "y": 0.1568,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Learn the derivatives:",
+      "file": "audio/Unit 4/Lesson 1/U4 L1 EX 3 PG 59.mp3"
+    },
+    {
+      "page": 60,
+      "x": 0.1302,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Read the text.",
+      "file": "audio/Unit 4/Lesson 1/U4 L1 EX5 PG 60.mp3"
+    },
+    {
+      "page": 62,
+      "x": 0.1302,
+      "y": 0.3936,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 7 – Answer the following questions.",
+      "file": "audio/Unit 4/Lesson 1/U4 L1 EX 7 PG 62.mp3"
+    },
+    {
+      "page": 63,
+      "x": 0.0836,
+      "y": 0.8045,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Transcribe and read the following.",
+      "file": "audio/Unit 4/Lesson 2/U4 L2 EX 1 PG 63.mp3"
+    },
+    {
+      "page": 64,
+      "x": 0.1302,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Learn the new words with their definitions.",
+      "file": "audio/Unit 4/Lesson 2/U4 L2 EX 2 PG 64.mp3"
+    },
+    {
+      "page": 64,
+      "x": 0.1302,
+      "y": 0.4872,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the text and be ready to answer the",
+      "file": "audio/Unit 4/Lesson 2/U4 L2 EX 4 PG64.mp3"
+    },
+    {
+      "page": 65,
+      "x": 0.0836,
+      "y": 0.8409,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Transcribe and read the following.",
+      "file": "audio/Unit 4/Lesson 3/U4 L3 EX1 PG 65.mp3"
+    },
+    {
+      "page": 65,
+      "x": 0.0836,
+      "y": 0.3033,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 6 – Answer the questions.",
+      "file": "audio/Unit 4/Lesson 2/U4 L2 EX 6 PG65.mp3"
+    },
+    {
+      "page": 66,
+      "x": 0.1302,
+      "y": 0.1408,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Learn the words with their definitions.",
+      "file": "audio/Unit 4/Lesson 3/U4 L3 EX2 PG66.mp3"
+    },
+    {
+      "page": 67,
+      "x": 0.0836,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the text and be ready to answer the",
+      "file": "audio/Unit 4/Lesson 3/U4 L3 EX4 PG 67.mp3"
+    },
+    {
+      "page": 68,
+      "x": 0.1302,
+      "y": 0.3302,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Transcribe and read the following.",
+      "file": "audio/Unit 4/Lesson 4/U4 L4 EX1 PG 68.mp3"
+    },
+    {
+      "page": 68,
+      "x": 0.1302,
+      "y": 0.4428,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Learn the words with their definitions.",
+      "file": "audio/Unit 4/Lesson 4/U4 L4 EX2 PG 68.mp3"
+    },
+    {
+      "page": 69,
+      "x": 0.0836,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the text and be ready to answer the",
+      "file": "audio/Unit 4/Lesson 4/U4 L4 EX4 PG 69.mp3"
+    },
+    {
+      "page": 70,
+      "x": 0.1302,
+      "y": 0.1268,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Transcribe and read the following words.",
+      "file": "audio/Unit 4/Lesson 5/U4 L5 EX 1 PG 70.mp3"
+    },
+    {
+      "page": 70,
+      "x": 0.1302,
+      "y": 0.2394,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Learn the new words and their definitions.",
+      "file": "audio/Unit 4/Lesson 5/U4 L5 EX 2 PG70.mp3"
+    },
+    {
+      "page": 71,
+      "x": 0.0836,
+      "y": 0.2086,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the text and be ready to answer the",
+      "file": "audio/Unit 4/Lesson 5/U4 L5 EX 4 PG 71.mp3"
+    },
+    {
+      "page": 75,
+      "x": 0.0836,
+      "y": 0.178,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Discuss the following with a partner before you re",
+      "file": "audio/Unit 5/Lesson 1/U5 L1 EX 1 PG75.mp3"
+    },
+    {
+      "page": 75,
+      "x": 0.0836,
+      "y": 0.4834,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Vocabulary development.",
+      "file": "audio/Unit 5/Lesson 1/U5 L1 EX 2 PG 75.mp3"
+    },
+    {
+      "page": 76,
+      "x": 0.1302,
+      "y": 0.5707,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Read the text.",
+      "file": "audio/Unit 5/Lesson 1/U5 L1 EX 3 PG 76.mp3"
+    },
+    {
+      "page": 77,
+      "x": 0.0836,
+      "y": 0.4114,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – What happens if we don’t think about nature.",
+      "file": "audio/Unit 5/Lesson 1/U5 L1 EX5 PG 77.mp3"
+    },
+    {
+      "page": 78,
+      "x": 0.1302,
+      "y": 0.1676,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – With your partner read the following questions. Gi",
+      "file": "audio/Unit 5/Lesson 2/U5 L2 EX 1 PG78.mp3"
+    },
+    {
+      "page": 80,
+      "x": 0.1302,
+      "y": 0.1408,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the text and answer the questions.",
+      "file": "audio/Unit 5/Lesson 2/U5 L2 EX 4 PG 80.mp3"
+    },
+    {
+      "page": 80,
+      "x": 0.1302,
+      "y": 0.7275,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Read some facts.",
+      "file": "audio/Unit 5/Lesson 2/U5 L2 ES 5 PG80.mp3"
+    },
+    {
+      "page": 81,
+      "x": 0.0836,
+      "y": 0.1408,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 6 – Complete the dialogue using the phrases from the",
+      "file": "audio/Unit 5/Lesson 2/U5 L2 EX 6 PG 81.mp3"
+    },
+    {
+      "page": 82,
+      "x": 0.1302,
+      "y": 0.1497,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 7 – Join the sentences with the correct conjunction",
+      "file": "audio/Unit 5/Lesson 2/U5 L2 EX 7 PG82.mp3"
+    },
+    {
+      "page": 83,
+      "x": 0.0836,
+      "y": 0.1257,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Discuss.",
+      "file": "audio/Unit 5/Lesson 3/U5 L3 EX 1 PG83.mp3"
+    },
+    {
+      "page": 83,
+      "x": 0.0836,
+      "y": 0.6355,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Read the text and do the following tasks below.",
+      "file": "audio/Unit 5/Lesson 3/U5 L3 EX 3 PG 83.mp3"
+    },
+    {
+      "page": 85,
+      "x": 0.0836,
+      "y": 0.6544,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Discuss the following with a partner before you re",
+      "file": "audio/Unit 5/Lesson 4/U5 L4 EX 1 PG 85.mp3"
+    },
+    {
+      "page": 86,
+      "x": 0.1302,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Note the following words and expressions that",
+      "file": "audio/Unit 5/Lesson 4/U5 L4 EX 2 PG 86.mp3"
+    },
+    {
+      "page": 86,
+      "x": 0.1302,
+      "y": 0.3816,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Vocabulary development.",
+      "file": "audio/Unit 5/Lesson 4/U5 L4 EX3 PG 86.mp3"
+    },
+    {
+      "page": 88,
+      "x": 0.1302,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Read the text.",
+      "file": "audio/Unit 5/Lesson 4/U5 L4 EX 5 PG 88.mp3"
+    },
+    {
+      "page": 89,
+      "x": 0.0836,
+      "y": 0.7275,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 6 – Answer the following comprehension questions.",
+      "file": "audio/Unit 5/Lesson 4/U5 L4 EX 6 PG 89.mp3"
+    },
+    {
+      "page": 90,
+      "x": 0.1302,
+      "y": 0.3662,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 8 – Here are instructions how to make a perfect lawn.",
+      "file": "audio/Unit 5/Lesson 4/U5 L4 EX8 PG 90.mp3"
+    },
+    {
+      "page": 91,
+      "x": 0.0836,
+      "y": 0.4975,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Discuss the following with a partner.",
+      "file": "audio/Unit 5/Lesson 5/U5 L5 EX 1 PG 91.mp3"
+    },
+    {
+      "page": 91,
+      "x": 0.0836,
+      "y": 0.4975,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Discuss the following with a partner.",
+      "file": "audio/Unit 5/Lesson 5/U5 L5 EX1 PGB91.mp3"
+    },
+    {
+      "page": 92,
+      "x": 0.1302,
+      "y": 0.1771,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Vocabulary development.",
+      "file": "audio/Unit 5/Lesson 5/U5 L5 EX 3 PG 92.mp3"
+    },
+    {
+      "page": 93,
+      "x": 0.0836,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Read the text.",
+      "file": "audio/Unit 5/Lesson 5/U5 L5 EX5 PG93.mp3"
+    },
+    {
+      "page": 96,
+      "x": 0.1302,
+      "y": 0.7082,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 9 – Answer the following comprehension questions.",
+      "file": "audio/Unit 5/Lesson 5/U5 L5 EX 9 PG96.mp3"
+    },
+    {
+      "page": 98,
+      "x": 0.1302,
+      "y": 0.2303,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Answer the questions.",
+      "file": "audio/Unit 6/Lesson 1/U6 L1 EX 1 PG 98.mp3"
+    },
+    {
+      "page": 98,
+      "x": 0.1302,
+      "y": 0.4106,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Read and answer the comprehension questions.",
+      "file": "audio/Unit 6/Lesson 1/U6 L1 EX 2 PG 98.mp3"
+    },
+    {
+      "page": 99,
+      "x": 0.0836,
+      "y": 0.3939,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Read the text and answer the comprehension",
+      "file": "audio/Unit 6/Lesson 2/U6 L2 EX 1 PG 99.mp3"
+    },
+    {
+      "page": 99,
+      "x": 0.0836,
+      "y": 0.7999,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Answer the questions.",
+      "file": "audio/Unit 6/Lesson 2/U6 L2 EX2 PG 99.mp3"
+    },
+    {
+      "page": 99,
+      "x": 0.0836,
+      "y": 0.2122,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – What countries are known as the cradle of ancient ",
+      "file": "audio/Unit 6/Lesson 1/U6 L1 EX 3 PG 99.mp3"
+    },
+    {
+      "page": 100,
+      "x": 0.1302,
+      "y": 0.7811,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Answer the following questions.",
+      "file": "audio/Unit 6/Lesson 3/U6 L3 EX2 PG 100.mp3"
+    },
+    {
+      "page": 100,
+      "x": 0.1302,
+      "y": 0.1453,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Read a fable (story) with a morale. It’s called “T",
+      "file": "audio/Unit 6/Lesson 2/U6 L2 EX 3 PG 100.mp3"
+    },
+    {
+      "page": 101,
+      "x": 0.0836,
+      "y": 0.2493,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Note the following expressions and words that",
+      "file": "audio/Unit 6/Lesson 3/U6 L3 EX 3 PG 101.mp3"
+    },
+    {
+      "page": 101,
+      "x": 0.0836,
+      "y": 0.4923,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the story.",
+      "file": "audio/Unit 6/Lesson 3/U6 L3 EX4 PG 101.mp3"
+    },
+    {
+      "page": 103,
+      "x": 0.0836,
+      "y": 0.6145,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Answer the following questions.",
+      "file": "audio/Unit 6/Lesson 4/U6 L4 EX1 PG 103.mp3"
+    },
+    {
+      "page": 103,
+      "x": 0.0836,
+      "y": 0.7903,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Note the following words that appear in the story.",
+      "file": "audio/Unit 6/Lesson 4/U6 L4 EX 2 PG 103.mp3"
+    },
+    {
+      "page": 103,
+      "x": 0.0836,
+      "y": 0.186,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 7 – Read the statements and decide whether statement",
+      "file": "audio/Unit 6/Lesson 3/U6 L3 EX 7 PG 103.mp3"
+    },
+    {
+      "page": 103,
+      "x": 0.0836,
+      "y": 0.3392,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 8 – Answer the following questions.",
+      "file": "audio/Unit 6/Lesson 3/U6 L3 EX 8 PG 103.mp3"
+    },
+    {
+      "page": 108,
+      "x": 0.1302,
+      "y": 0.3485,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 10 – Pair off with a partner and discuss your visit to ",
+      "file": "audio/Unit 6/Lesson 4/U6 L4 EX 10 PG 108.mp3"
+    },
+    {
+      "page": 109,
+      "x": 0.0836,
+      "y": 0.1313,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Discuss with your classmate:",
+      "file": "audio/Unit 6/Lesson 5/U6 L5 EX 1 PG 109.mp3"
+    },
+    {
+      "page": 109,
+      "x": 0.0836,
+      "y": 0.1801,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – What did you do there?",
+      "file": "audio/Unit 6/Lesson 5/U6 L5 EX 2 PG 109.mp3"
+    },
+    {
+      "page": 110,
+      "x": 0.1302,
+      "y": 0.2404,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Learn the derivatives.",
+      "file": "audio/Unit 6/Lesson 5/U6 L5 EX 3 PG 110.mp3"
+    },
+    {
+      "page": 111,
+      "x": 0.0836,
+      "y": 0.1692,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Read the text.",
+      "file": "audio/Unit 6/Lesson 5/U6 L5 EX 5 PG 111.mp3"
+    },
+    {
+      "page": 113,
+      "x": 0.0836,
+      "y": 0.5844,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 9 – Answer the comprehension questions on the text.",
+      "file": "audio/Unit 6/Lesson 5/U6 L5 EX 9 PG 113.mp3"
+    },
+    {
+      "page": 114,
+      "x": 0.1302,
+      "y": 0.6147,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Vocabulary development.",
+      "file": "audio/Unit 6/Lesson 6/U6 L6 EX 1 PG 114.mp3"
+    },
+    {
+      "page": 116,
+      "x": 0.1302,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Vocabulary development.",
+      "file": "audio/Unit 6/Lesson 6/U6 L6 EX5 PG 116.mp3"
+    },
+    {
+      "page": 116,
+      "x": 0.1302,
+      "y": 0.5451,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 6 – Learn the word derivation.",
+      "file": "audio/Unit 6/Lesson 6/U6 L6 EX 6 PG 116.mp3"
+    },
+    {
+      "page": 117,
+      "x": 0.0836,
+      "y": 0.3092,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 8 – Read the text.",
+      "file": "audio/Unit 6/Lesson 6/U6 L6 EX8 PG 117.mp3"
+    },
+    {
+      "page": 118,
+      "x": 0.1302,
+      "y": 0.5694,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 10 – Discuss the following.",
+      "file": "audio/Unit 6/Lesson 6/U6 L6 EX 10 PG 118.mp3"
+    },
+    {
+      "page": 119,
+      "x": 0.0836,
+      "y": 0.2944,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 12 – Read through the passage and pay attention to how",
+      "file": "audio/Unit 6/Lesson 6/U6 L6 EX 12 PG 119.mp3"
+    },
+    {
+      "page": 120,
+      "x": 0.1302,
+      "y": 0.1268,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Discuss with a partner.",
+      "file": "audio/Unit 6/Lesson 7/U6 L7 EX 1 PG 120.mp3"
+    },
+    {
+      "page": 120,
+      "x": 0.1302,
+      "y": 0.1757,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – What are they famous for?",
+      "file": "audio/Unit 6/Lesson 7/U6 L7 EX 2 PG 120.mp3"
+    },
+    {
+      "page": 121,
+      "x": 0.0836,
+      "y": 0.4759,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Read.",
+      "file": "audio/Unit 6/Lesson 7/U6 L7 EX 5 PG 121.mp3"
+    },
+    {
+      "page": 123,
+      "x": 0.0836,
+      "y": 0.7725,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 8 – Answer the reading comprehension questions.",
+      "file": "audio/Unit 6/Lesson 7/U6 L7 EX 8 PG 123.mp3"
+    },
+    {
+      "page": 124,
+      "x": 0.1302,
+      "y": 0.2537,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 9 – Pair of with a partner and discuss the following.",
+      "file": "audio/Unit 6/Lesson 7/U6 L7 EX 9 PG 124.mp3"
+    },
+    {
+      "page": 124,
+      "x": 0.1302,
+      "y": 0.4566,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 10 – William Shakespeare was an unparalleled sonnet",
+      "file": "audio/Unit 6/Lesson 7/U6 L7 EX 10 PG 124.mp3"
+    },
+    {
+      "page": 129,
+      "x": 0.0836,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Vocabulary development.",
+      "file": "audio/Unit 7/Lesson 1/U7 L1 EX 5 PG 129.mp3"
+    },
+    {
+      "page": 129,
+      "x": 0.0836,
+      "y": 0.3667,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 7 – Read the text and say if you agree or disagree wit",
+      "file": "audio/Unit 7/Lesson 1/U7 L1 EX 7 PG 129.mp3"
+    },
+    {
+      "page": 130,
+      "x": 0.1302,
+      "y": 0.4342,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Transcribe and say the following.",
+      "file": "audio/Unit 7/Lesson 2/U7 L2 EX 1 PG 130.mp3"
+    },
+    {
+      "page": 130,
+      "x": 0.1302,
+      "y": 0.1493,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Travelling provides positive effects and benefits ",
+      "file": "audio/Unit 7/Lesson 2/U7 L2 EX 2 PG 130.mp3"
+    },
+    {
+      "page": 131,
+      "x": 0.0836,
+      "y": 0.2807,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Read the text and say which way of travelling you",
+      "file": "audio/Unit 7/Lesson 2/U7 L2 EX4 PG 131.mp3"
+    },
+    {
+      "page": 132,
+      "x": 0.1302,
+      "y": 0.4524,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Pair off with another student and try to discuss t",
+      "file": "audio/Unit 7/Lesson 3/U7 L3 EX1 PG 132.mp3"
+    },
+    {
+      "page": 133,
+      "x": 0.0836,
+      "y": 0.213,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Make these neutral sentences emphatic.",
+      "file": "audio/Unit 7/Lesson 3/U7 L3 EX 3 PG 133.mp3"
+    },
+    {
+      "page": 133,
+      "x": 0.0836,
+      "y": 0.3296,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Mike’s uncle is a famous actor.",
+      "file": "audio/Unit 7/Lesson 3/U7 L3 EX4 PG 133.mp3"
+    },
+    {
+      "page": 133,
+      "x": 0.0836,
+      "y": 0.6001,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – There used to be a cinema here before the war.",
+      "file": "audio/Unit 7/Lesson 3/U7 L3 EX 5 PG 133.mp3"
+    },
+    {
+      "page": 134,
+      "x": 0.1302,
+      "y": 0.7302,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 7 – Read the text.",
+      "file": "audio/Unit 7/Lesson 3/U7 L3 EX7 PG 134.mp3"
+    },
+    {
+      "page": 138,
+      "x": 0.1302,
+      "y": 0.3215,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 9 – Read and say whether the statements are true or X",
+      "file": "audio/Unit 7/Lesson 3/U7 L3 EX 9 PG 138.mp3"
+    },
+    {
+      "page": 139,
+      "x": 0.0836,
+      "y": 0.4276,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 11 – Answer the questions on the text.",
+      "file": "audio/Unit 7/Lesson 3/U7 L3 EX 11 PG 139.mp3"
+    },
+    {
+      "page": 139,
+      "x": 0.0836,
+      "y": 0.7434,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 12 – Pair off with another student and discuss the",
+      "file": "audio/Unit 7/Lesson 3/U7 L3 EX 12 PG 139.mp3"
+    },
+    {
+      "page": 142,
+      "x": 0.1302,
+      "y": 0.1928,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Discuss the following with a partner.",
+      "file": "audio/Unit 8/Lesson 1/U8 L1 EX 1 PG 142.mp3"
+    },
+    {
+      "page": 142,
+      "x": 0.1302,
+      "y": 0.2642,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Have you chosen your future profession?",
+      "file": "audio/Unit 8/Lesson 1/U8 L1 EX 3 PG 142.mp3"
+    },
+    {
+      "page": 143,
+      "x": 0.0836,
+      "y": 0.4536,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 4 – Learn the derivatives.",
+      "file": "audio/Unit 8/Lesson 1/U8 L1 EX4 PG 143.mp3"
+    },
+    {
+      "page": 146,
+      "x": 0.1036,
+      "y": 0.5104,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Do you need some help",
+      "file": "audio/Unit 8/Lesson 2/U8 L2 EX 2 PG 146.mp3"
+    },
+    {
+      "page": 147,
+      "x": 0.0836,
+      "y": 0.271,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Read the text.",
+      "file": "audio/Unit 8/Lesson 2/U8 L2 EX 3 PG 147.mp3"
+    },
+    {
+      "page": 148,
+      "x": 0.1302,
+      "y": 0.1494,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Learn the active vocabulary.",
+      "file": "audio/Unit 8/Lesson 3/U8 L3 EX 1 PG 148.mp3"
+    },
+    {
+      "page": 148,
+      "x": 0.1302,
+      "y": 0.3571,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 2 – Imagine that you are giving an interview on your",
+      "file": "audio/Unit 8/Lesson 3/U8 L3 EX 2 PG 148.mp3"
+    },
+    {
+      "page": 148,
+      "x": 0.1302,
+      "y": 0.5825,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 3 – Read the text.",
+      "file": "audio/Unit 8/Lesson 3/U8 L3 EX 3 PG 148.mp3"
+    },
+    {
+      "page": 150,
+      "x": 0.1302,
+      "y": 0.7905,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 1 – Read about Tom’s job.",
+      "file": "audio/Unit 8/Lesson 4/U8 L4 EX1 PG 150.mp3"
+    },
+    {
+      "page": 150,
+      "x": 0.1302,
+      "y": 0.0779,
+      "w": 0.047,
+      "h": 0.0282,
+      "label": "Ex 5 – Job interview is a meeting where a person looking",
+      "file": "audio/Unit 8/Lesson 3/U8 L3 EX 5 PG 150.mp3"
+    }
+  ]
+}

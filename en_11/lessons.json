@@ -1,0 +1,980 @@
+{
+  "book": "book1.pdf",
+  "lessons": [
+    {
+      "unit": 1,
+      "lesson": 1,
+      "startPage": 7,
+      "endPage": 10,
+      "audio": [
+        {
+          "file": "audio/Unit 1/Lesson 1/U1 l1 ex 6 pg 10.mp3",
+          "page": 10
+        },
+        {
+          "file": "audio/Unit 1/Lesson 1/U1 L1 ex 4.mp3",
+          "page": null
+        },
+        {
+          "file": "audio/Unit 1/Lesson 1/U1 l1 ex 1.mp3",
+          "page": null
+        },
+        {
+          "file": "audio/Unit 1/Lesson 1/U1 l1 ex 2.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 1,
+      "lesson": 2,
+      "startPage": 11,
+      "endPage": 14,
+      "audio": [
+        {
+          "file": "audio/Unit 1/Lesson 2/U1 L2 ex 2 pg 11.mp3",
+          "page": 11
+        },
+        {
+          "file": "audio/Unit 1/Lesson 2/U1 L2 EX4 PG13.mp3",
+          "page": 13
+        },
+        {
+          "file": "audio/Unit 1/Lesson 2/U1 L2 EX7 PG 14.mp3",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "unit": 1,
+      "lesson": 3,
+      "startPage": 15,
+      "endPage": 17,
+      "audio": [
+        {
+          "file": "audio/Unit 1/Lesson 3/U1 L3 EX 1 PG 15.mp3",
+          "page": 15
+        },
+        {
+          "file": "audio/Unit 1/Lesson 3/U1 L3 EX 2 PG 15.mp3",
+          "page": 15
+        },
+        {
+          "file": "audio/Unit 1/Lesson 3/U1 L3 ex 4 pg 16.mp3",
+          "page": 16
+        },
+        {
+          "file": "audio/Unit 1/Lesson 3/U1 L3 EX 7 PG18.mp3",
+          "page": null
+        },
+        {
+          "file": "audio/Unit 1/Lesson 3/U1 L3 EX8 PG 18.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 1,
+      "lesson": 4,
+      "startPage": 18,
+      "endPage": 21,
+      "audio": [
+        {
+          "file": "audio/Unit 1/Lesson 4/U1 L4 EX 4 PG 19.mp3",
+          "page": 19
+        },
+        {
+          "file": "audio/Unit 1/Lesson 4/U1 L4 EX2 PG 19.mp3",
+          "page": 19
+        },
+        {
+          "file": "audio/Unit 1/Lesson 4/U1 L4 EX 6 PG 20.mp3",
+          "page": 20
+        },
+        {
+          "file": "audio/Unit 1/Lesson 4/U1 L4 EX 7 PG 20.mp3",
+          "page": 20
+        },
+        {
+          "file": "audio/Unit 1/Lesson 4/U1 L4 EX 9 PG 21.mp3",
+          "page": 21
+        }
+      ]
+    },
+    {
+      "unit": 1,
+      "lesson": 5,
+      "startPage": 22,
+      "endPage": 25,
+      "audio": [
+        {
+          "file": "audio/Unit 1/Lesson 5/U1 L5 EX 2 PG22.mp3",
+          "page": 22
+        },
+        {
+          "file": "audio/Unit 1/Lesson 5/U1 L5 EX 3 PG 22.mp3",
+          "page": 22
+        },
+        {
+          "file": "audio/Unit 1/Lesson 5/U1 L5 EX1 PG22.mp3",
+          "page": 22
+        },
+        {
+          "file": "audio/Unit 1/Lesson 5/U1 L5 EX5 PG 23.mp3",
+          "page": 23
+        },
+        {
+          "file": "audio/Unit 1/Lesson 5/U1 L5 EX8 PG 25.mp3",
+          "page": 25
+        },
+        {
+          "file": "audio/Unit 1/Lesson 5/U1 L5 EX 11 PG26.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 1,
+      "lesson": 6,
+      "startPage": 26,
+      "endPage": 30,
+      "audio": [
+        {
+          "file": "audio/Unit 1/Lesson 6/U1 L6 EX 1 PG 26.mp3",
+          "page": 26
+        },
+        {
+          "file": "audio/Unit 1/Lesson 6/U1 L6 EX2 PG 27(2).mp3",
+          "page": 27
+        },
+        {
+          "file": "audio/Unit 1/Lesson 6/U1 L6 EX2 PG 27.mp3",
+          "page": 27
+        },
+        {
+          "file": "audio/Unit 1/Lesson 6/U1 L6 EX 5 PG28.mp3",
+          "page": 28
+        },
+        {
+          "file": "audio/Unit 1/Lesson 6/U1 L6 EX6 PG 28.mp3",
+          "page": 28
+        },
+        {
+          "file": "audio/Unit 1/Lesson 6/U1 L6 EX 10 PG 29.mp3",
+          "page": 29
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "startPage": 31,
+      "endPage": 32,
+      "audio": [
+        {
+          "file": "audio/Unit 2/Lesson 1/U2 L1 EX 1 PG 31.mp3",
+          "page": 31
+        },
+        {
+          "file": "audio/Unit 2/Lesson 1/U2 L1 EX 2 PG 31.mp3",
+          "page": 31
+        },
+        {
+          "file": "audio/Unit 2/Lesson 1/U2 L1 EX 3 PG 32.mp3",
+          "page": 32
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "startPage": 33,
+      "endPage": 34,
+      "audio": [
+        {
+          "file": "audio/Unit 2/Lesson 2/U2 L2 EX 1 PG33.mp3",
+          "page": 33
+        },
+        {
+          "file": "audio/Unit 2/Lesson 2/U2 L2 EX 3 PG34.mp3",
+          "page": 34
+        },
+        {
+          "file": "audio/Unit 2/Lesson 2/U2 L2 EX4 PG 34.mp3",
+          "page": 34
+        },
+        {
+          "file": "audio/Unit 2/Lesson 2/U2 L2 EX 5 PG35.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "startPage": 35,
+      "endPage": 36,
+      "audio": [
+        {
+          "file": "audio/Unit 2/Lesson 3/U2 L3 EX1 PG 35.mp3",
+          "page": 35
+        },
+        {
+          "file": "audio/Unit 2/Lesson 3/U2 L3 EX3 PG 36.mp3",
+          "page": 36
+        },
+        {
+          "file": "audio/Unit 2/Lesson 3/U2 L3 EX4 PG 37(2).mp3",
+          "page": null
+        },
+        {
+          "file": "audio/Unit 2/Lesson 3/U2 L3 EX4 PG 37.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "startPage": 37,
+      "endPage": 40,
+      "audio": [
+        {
+          "file": "audio/Unit 2/Lesson 4/U2 L4 EX 1 PG37.mp3",
+          "page": 37
+        },
+        {
+          "file": "audio/Unit 2/Lesson 4/U2 L4 EX 2 PG 38.mp3",
+          "page": 38
+        },
+        {
+          "file": "audio/Unit 2/Lesson 4/U2 L4 EX4 PG 40.mp3",
+          "page": 40
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "startPage": 41,
+      "endPage": 44,
+      "audio": [
+        {
+          "file": "audio/Unit 2/Lesson 5/U2 L5 EX 1 PG 41.mp3",
+          "page": 41
+        },
+        {
+          "file": "audio/Unit 2/Lesson 5/U2 L5 EX 3 PG 42.mp3",
+          "page": 42
+        },
+        {
+          "file": "audio/Unit 2/Lesson 5/U2 L5 EX 4 PG 43.mp3",
+          "page": 43
+        },
+        {
+          "file": "audio/Unit 2/Lesson 5/U2 L5 EX10 PG 44.mp3",
+          "page": 44
+        }
+      ]
+    },
+    {
+      "unit": 2,
+      "lesson": 6,
+      "startPage": 45,
+      "endPage": 47,
+      "audio": [
+        {
+          "file": "audio/Unit 2/Lesson 6/U2 L6 EX 2 PG45.mp3",
+          "page": 45
+        },
+        {
+          "file": "audio/Unit 2/Lesson 6/U2 L6 EX3 PG 45.mp3",
+          "page": 45
+        },
+        {
+          "file": "audio/Unit 2/Lesson 6/U2 L6 EX 7 PG 46.mp3",
+          "page": 46
+        },
+        {
+          "file": "audio/Unit 2/Lesson 6/U2 L6 EX8 PG 46.mp3",
+          "page": 46
+        },
+        {
+          "file": "audio/Unit 2/Lesson 6/U2 L6 EX10 PG 47.mp3",
+          "page": 47
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "startPage": 48,
+      "endPage": 49,
+      "audio": [
+        {
+          "file": "audio/Unit 3/Lesson 1/U3 L1 EX 1 PG 48.mp3",
+          "page": 48
+        },
+        {
+          "file": "audio/Unit 3/Lesson 1/U3 L1 EX 2 PG 48.mp3",
+          "page": 48
+        },
+        {
+          "file": "audio/Unit 3/Lesson 1/U3 L1 EX 4 PG 48.mp3",
+          "page": 48
+        },
+        {
+          "file": "audio/Unit 3/Lesson 1/U3 L1 EX 7 PG 49.mp3",
+          "page": 49
+        },
+        {
+          "file": "audio/Unit 3/Lesson 1/U3 L1 EX8 PG 50.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "startPage": 50,
+      "endPage": 51,
+      "audio": [
+        {
+          "file": "audio/Unit 3/Lesson 2/U3 L2 EX 1 PG 50.mp3",
+          "page": 50
+        },
+        {
+          "file": "audio/Unit 3/Lesson 2/U3 L2 EX2 PG 50.mp3",
+          "page": 50
+        },
+        {
+          "file": "audio/Unit 3/Lesson 2/U3 L2 EX 4 PG51.mp3",
+          "page": 51
+        },
+        {
+          "file": "audio/Unit 3/Lesson 2/U3 L2 EX 5 PGB52.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "startPage": 52,
+      "endPage": 57,
+      "audio": [
+        {
+          "file": "audio/Unit 3/Lesson 3/U3 L3 EX 1 PG 52.mp3",
+          "page": 52
+        },
+        {
+          "file": "audio/Unit 3/Lesson 3/U3 L3 EX 3 PG 53.mp3",
+          "page": 53
+        },
+        {
+          "file": "audio/Unit 3/Lesson 3/U3 L3 EX 4 PG53.mp3",
+          "page": 53
+        },
+        {
+          "file": "audio/Unit 3/Lesson 3/U3 L3 EX2 PG53.mp3",
+          "page": 53
+        },
+        {
+          "file": "audio/Unit 3/Lesson 3/U3 L3 EX 7 PG 56.mp3",
+          "page": 56
+        },
+        {
+          "file": "audio/Unit 3/Lesson 3/U3 L3 EX6 PG 56.mp3",
+          "page": 56
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "startPage": 58,
+      "endPage": 62,
+      "audio": [
+        {
+          "file": "audio/Unit 4/Lesson 1/U4 L1 EX 1 PG 58.mp3",
+          "page": 58
+        },
+        {
+          "file": "audio/Unit 4/Lesson 1/U4 L1 EX 2 PG58.mp3",
+          "page": 58
+        },
+        {
+          "file": "audio/Unit 4/Lesson 1/U4 L1 EX 3 PG 59.mp3",
+          "page": 59
+        },
+        {
+          "file": "audio/Unit 4/Lesson 1/U4 L1 EX5 PG 60.mp3",
+          "page": 60
+        },
+        {
+          "file": "audio/Unit 4/Lesson 1/U4 L1 EX 7 PG 62.mp3",
+          "page": 62
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "startPage": 63,
+      "endPage": 64,
+      "audio": [
+        {
+          "file": "audio/Unit 4/Lesson 2/U4 L2 EX 1 PG 63.mp3",
+          "page": 63
+        },
+        {
+          "file": "audio/Unit 4/Lesson 2/U4 L2 EX 2 PG 64.mp3",
+          "page": 64
+        },
+        {
+          "file": "audio/Unit 4/Lesson 2/U4 L2 EX 4 PG64.mp3",
+          "page": 64
+        },
+        {
+          "file": "audio/Unit 4/Lesson 2/U4 L2 EX 6 PG65.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "startPage": 65,
+      "endPage": 67,
+      "audio": [
+        {
+          "file": "audio/Unit 4/Lesson 3/U4 L3 EX1 PG 65.mp3",
+          "page": 65
+        },
+        {
+          "file": "audio/Unit 4/Lesson 3/U4 L3 EX2 PG66.mp3",
+          "page": 66
+        },
+        {
+          "file": "audio/Unit 4/Lesson 3/U4 L3 EX4 PG 67.mp3",
+          "page": 67
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "startPage": 68,
+      "endPage": 69,
+      "audio": [
+        {
+          "file": "audio/Unit 4/Lesson 4/U4 L4 EX1 PG 68.mp3",
+          "page": 68
+        },
+        {
+          "file": "audio/Unit 4/Lesson 4/U4 L4 EX2 PG 68.mp3",
+          "page": 68
+        },
+        {
+          "file": "audio/Unit 4/Lesson 4/U4 L4 EX4 PG 69.mp3",
+          "page": 69
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "startPage": 70,
+      "endPage": 71,
+      "audio": [
+        {
+          "file": "audio/Unit 4/Lesson 5/U4 L5 EX 1 PG 70.mp3",
+          "page": 70
+        },
+        {
+          "file": "audio/Unit 4/Lesson 5/U4 L5 EX 2 PG70.mp3",
+          "page": 70
+        },
+        {
+          "file": "audio/Unit 4/Lesson 5/U4 L5 EX 4 PG 71.mp3",
+          "page": 71
+        }
+      ]
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "startPage": 72,
+      "endPage": 74,
+      "audio": []
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "startPage": 75,
+      "endPage": 77,
+      "audio": [
+        {
+          "file": "audio/Unit 5/Lesson 1/U5 L1 EX 1 PG75.mp3",
+          "page": 75
+        },
+        {
+          "file": "audio/Unit 5/Lesson 1/U5 L1 EX 2 PG 75.mp3",
+          "page": 75
+        },
+        {
+          "file": "audio/Unit 5/Lesson 1/U5 L1 EX 3 PG 76.mp3",
+          "page": 76
+        },
+        {
+          "file": "audio/Unit 5/Lesson 1/U5 L1 EX5 PG 77.mp3",
+          "page": 77
+        }
+      ]
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "startPage": 78,
+      "endPage": 82,
+      "audio": [
+        {
+          "file": "audio/Unit 5/Lesson 2/U5 L2 EX 1 PG78.mp3",
+          "page": 78
+        },
+        {
+          "file": "audio/Unit 5/Lesson 2/U5 L2 ES 5 PG80.mp3",
+          "page": 80
+        },
+        {
+          "file": "audio/Unit 5/Lesson 2/U5 L2 EX 4 PG 80.mp3",
+          "page": 80
+        },
+        {
+          "file": "audio/Unit 5/Lesson 2/U5 L2 EX 6 PG 81.mp3",
+          "page": 81
+        },
+        {
+          "file": "audio/Unit 5/Lesson 2/U5 L2 EX 7 PG82.mp3",
+          "page": 82
+        }
+      ]
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "startPage": 83,
+      "endPage": 84,
+      "audio": [
+        {
+          "file": "audio/Unit 5/Lesson 3/U5 L3 EX 1 PG83.mp3",
+          "page": 83
+        },
+        {
+          "file": "audio/Unit 5/Lesson 3/U5 L3 EX 3 PG 83.mp3",
+          "page": 83
+        }
+      ]
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "startPage": 85,
+      "endPage": 90,
+      "audio": [
+        {
+          "file": "audio/Unit 5/Lesson 4/U5 L4 EX 1 PG 85.mp3",
+          "page": 85
+        },
+        {
+          "file": "audio/Unit 5/Lesson 4/U5 L4 EX 2 PG 86.mp3",
+          "page": 86
+        },
+        {
+          "file": "audio/Unit 5/Lesson 4/U5 L4 EX3 PG 86.mp3",
+          "page": 86
+        },
+        {
+          "file": "audio/Unit 5/Lesson 4/U5 L4 EX 5 PG 88.mp3",
+          "page": 88
+        },
+        {
+          "file": "audio/Unit 5/Lesson 4/U5 L4 EX 6 PG 89.mp3",
+          "page": 89
+        },
+        {
+          "file": "audio/Unit 5/Lesson 4/U5 L4 EX8 PG 90.mp3",
+          "page": 90
+        }
+      ]
+    },
+    {
+      "unit": 5,
+      "lesson": 5,
+      "startPage": 91,
+      "endPage": 97,
+      "audio": [
+        {
+          "file": "audio/Unit 5/Lesson 5/U5 L5 EX 1 PG 91.mp3",
+          "page": 91
+        },
+        {
+          "file": "audio/Unit 5/Lesson 5/U5 L5 EX1 PGB91.mp3",
+          "page": 91
+        },
+        {
+          "file": "audio/Unit 5/Lesson 5/U5 L5 EX 3 PG 92.mp3",
+          "page": 92
+        },
+        {
+          "file": "audio/Unit 5/Lesson 5/U5 L5 EX5 PG93.mp3",
+          "page": 93
+        },
+        {
+          "file": "audio/Unit 5/Lesson 5/U5 L5 EX 8 PG 96.mp3",
+          "page": 96
+        },
+        {
+          "file": "audio/Unit 5/Lesson 5/U5 L5 EX 9 PG96.mp3",
+          "page": 96
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "lesson": 1,
+      "startPage": 98,
+      "endPage": 98,
+      "audio": [
+        {
+          "file": "audio/Unit 6/Lesson 1/U6 L1 EX 1 PG 98.mp3",
+          "page": 98
+        },
+        {
+          "file": "audio/Unit 6/Lesson 1/U6 L1 EX 2 PG 98.mp3",
+          "page": 98
+        },
+        {
+          "file": "audio/Unit 6/Lesson 1/U6 L1 EX 3 PG 99.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "lesson": 2,
+      "startPage": 99,
+      "endPage": 99,
+      "audio": [
+        {
+          "file": "audio/Unit 6/Lesson 2/U6 L2 EX 1 PG 99.mp3",
+          "page": 99
+        },
+        {
+          "file": "audio/Unit 6/Lesson 2/U6 L2 EX2 PG 99.mp3",
+          "page": 99
+        },
+        {
+          "file": "audio/Unit 6/Lesson 2/U6 L2 EX 3 PG 100.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "lesson": 3,
+      "startPage": 100,
+      "endPage": 102,
+      "audio": [
+        {
+          "file": "audio/Unit 6/Lesson 3/U6 L3 EX2 PG 100.mp3",
+          "page": 100
+        },
+        {
+          "file": "audio/Unit 6/Lesson 3/U6 L3 EX 3 PG 101.mp3",
+          "page": 101
+        },
+        {
+          "file": "audio/Unit 6/Lesson 3/U6 L3 EX4 PG 101.mp3",
+          "page": 101
+        },
+        {
+          "file": "audio/Unit 6/Lesson 3/U6 L3 EX 7 PG 103.mp3",
+          "page": null
+        },
+        {
+          "file": "audio/Unit 6/Lesson 3/U6 L3 EX 8 PG 103.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "lesson": 4,
+      "startPage": 103,
+      "endPage": 108,
+      "audio": [
+        {
+          "file": "audio/Unit 6/Lesson 4/U6 L4 EX1 PG 103.mp3",
+          "page": 103
+        },
+        {
+          "file": "audio/Unit 6/Lesson 4/U6 L4 EX 2 PG 103.mp3",
+          "page": 103
+        },
+        {
+          "file": "audio/Unit 6/Lesson 4/U6 L4 EX 10 PG 108.mp3",
+          "page": 108
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "lesson": 5,
+      "startPage": 109,
+      "endPage": 113,
+      "audio": [
+        {
+          "file": "audio/Unit 6/Lesson 5/U6 L5 EX 1 PG 109.mp3",
+          "page": 109
+        },
+        {
+          "file": "audio/Unit 6/Lesson 5/U6 L5 EX 2 PG 109.mp3",
+          "page": 109
+        },
+        {
+          "file": "audio/Unit 6/Lesson 5/U6 L5 EX 3 PG 110.mp3",
+          "page": 110
+        },
+        {
+          "file": "audio/Unit 6/Lesson 5/U6 L5 EX 5 PG 111.mp3",
+          "page": 111
+        },
+        {
+          "file": "audio/Unit 6/Lesson 5/U6 L5 EX 9 PG 113.mp3",
+          "page": 113
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "lesson": 6,
+      "startPage": 114,
+      "endPage": 119,
+      "audio": [
+        {
+          "file": "audio/Unit 6/Lesson 6/U6 L6 EX 1 PG 114.mp3",
+          "page": 114
+        },
+        {
+          "file": "audio/Unit 6/Lesson 6/U6 L6 EX 6 PG 116.mp3",
+          "page": 116
+        },
+        {
+          "file": "audio/Unit 6/Lesson 6/U6 L6 EX5 PG 116.mp3",
+          "page": 116
+        },
+        {
+          "file": "audio/Unit 6/Lesson 6/U6 L6 EX8 PG 117.mp3",
+          "page": 117
+        },
+        {
+          "file": "audio/Unit 6/Lesson 6/U6 L6 EX 10 PG 118.mp3",
+          "page": 118
+        },
+        {
+          "file": "audio/Unit 6/Lesson 6/U6 L6 EX 12 PG 119.mp3",
+          "page": 119
+        }
+      ]
+    },
+    {
+      "unit": 6,
+      "lesson": 7,
+      "startPage": 120,
+      "endPage": 127,
+      "audio": [
+        {
+          "file": "audio/Unit 6/Lesson 7/U6 L7 EX 1 PG 120.mp3",
+          "page": 120
+        },
+        {
+          "file": "audio/Unit 6/Lesson 7/U6 L7 EX 2 PG 120.mp3",
+          "page": 120
+        },
+        {
+          "file": "audio/Unit 6/Lesson 7/U6 L7 EX 5 PG 121.mp3",
+          "page": 121
+        },
+        {
+          "file": "audio/Unit 6/Lesson 7/U6 L7 EX 8 PG 123.mp3",
+          "page": 123
+        },
+        {
+          "file": "audio/Unit 6/Lesson 7/U6 L7 EX 10 PG 124.mp3",
+          "page": 124
+        },
+        {
+          "file": "audio/Unit 6/Lesson 7/U6 L7 EX 9 PG 124.mp3",
+          "page": 124
+        }
+      ]
+    },
+    {
+      "unit": 7,
+      "lesson": 1,
+      "startPage": 128,
+      "endPage": 129,
+      "audio": [
+        {
+          "file": "audio/Unit 7/Lesson 1/U7 L1 EX 5 PG 129.mp3",
+          "page": 129
+        },
+        {
+          "file": "audio/Unit 7/Lesson 1/U7 L1 EX 7 PG 129.mp3",
+          "page": 129
+        },
+        {
+          "file": "audio/Unit 7/Lesson 1/Vta_u7 l1.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 7,
+      "lesson": 2,
+      "startPage": 130,
+      "endPage": 131,
+      "audio": [
+        {
+          "file": "audio/Unit 7/Lesson 2/U7 L2 EX 1 PG 130.mp3",
+          "page": 130
+        },
+        {
+          "file": "audio/Unit 7/Lesson 2/U7 L2 EX 2 PG 130.mp3",
+          "page": 130
+        },
+        {
+          "file": "audio/Unit 7/Lesson 2/U7 L2 EX4 PG 131.mp3",
+          "page": 131
+        },
+        {
+          "file": "audio/Unit 7/Lesson 2/Vta_u7 l2.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 7,
+      "lesson": 3,
+      "startPage": 132,
+      "endPage": 141,
+      "audio": [
+        {
+          "file": "audio/Unit 7/Lesson 3/U7 L3 EX1 PG 132.mp3",
+          "page": 132
+        },
+        {
+          "file": "audio/Unit 7/Lesson 3/U7 L3 EX 3 PG 133.mp3",
+          "page": 133
+        },
+        {
+          "file": "audio/Unit 7/Lesson 3/U7 L3 EX 5 PG 133.mp3",
+          "page": 133
+        },
+        {
+          "file": "audio/Unit 7/Lesson 3/U7 L3 EX4 PG 133.mp3",
+          "page": 133
+        },
+        {
+          "file": "audio/Unit 7/Lesson 3/U7 L3 EX7 PG 134.mp3",
+          "page": 134
+        },
+        {
+          "file": "audio/Unit 7/Lesson 3/U7 L3 EX 9 PG 138.mp3",
+          "page": 138
+        },
+        {
+          "file": "audio/Unit 7/Lesson 3/U7 L3 EX 11 PG 139.mp3",
+          "page": 139
+        },
+        {
+          "file": "audio/Unit 7/Lesson 3/U7 L3 EX 12 PG 139.mp3",
+          "page": 139
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "lesson": 1,
+      "startPage": 142,
+      "endPage": 145,
+      "audio": [
+        {
+          "file": "audio/Unit 8/Lesson 1/U8 L1 EX 1 PG 142.mp3",
+          "page": 142
+        },
+        {
+          "file": "audio/Unit 8/Lesson 1/U8 L1 EX 3 PG 142.mp3",
+          "page": 142
+        },
+        {
+          "file": "audio/Unit 8/Lesson 1/U8 L1 EX4 PG 143.mp3",
+          "page": 143
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "lesson": 2,
+      "startPage": 146,
+      "endPage": 147,
+      "audio": [
+        {
+          "file": "audio/Unit 8/Lesson 2/U8 L2 EX 2 PG 146.mp3",
+          "page": 146
+        },
+        {
+          "file": "audio/Unit 8/Lesson 2/U8 L2 EX 3 PG 147.mp3",
+          "page": 147
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "lesson": 3,
+      "startPage": 148,
+      "endPage": 149,
+      "audio": [
+        {
+          "file": "audio/Unit 8/Lesson 3/U8 L3 EX 1 PG 148.mp3",
+          "page": 148
+        },
+        {
+          "file": "audio/Unit 8/Lesson 3/U8 L3 EX 2 PG 148.mp3",
+          "page": 148
+        },
+        {
+          "file": "audio/Unit 8/Lesson 3/U8 L3 EX 3 PG 148.mp3",
+          "page": 148
+        },
+        {
+          "file": "audio/Unit 8/Lesson 3/U8 L3 EX 5 PG 150.mp3",
+          "page": null
+        }
+      ]
+    },
+    {
+      "unit": 8,
+      "lesson": 4,
+      "startPage": 150,
+      "endPage": 151,
+      "audio": [
+        {
+          "file": "audio/Unit 8/Lesson 4/U8 L4 EX1 PG 150.mp3",
+          "page": 150
+        }
+      ]
+    }
+  ]
+}
